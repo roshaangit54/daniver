@@ -1,0 +1,166 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:
+  radial-gradient(circle at top,#2b0020,#000),
+  repeating-radial-gradient(circle,#111 0 1px,transparent 1px 20px);
+  min-height:100vh;
+  color:#fff;
+  overflow:hidden;
+}
+
+.screen{
+  display:none;
+  height:100vh;
+  width:100%;
+  padding:30px;
+  text-align:center;
+}
+
+#screen1 .circle{
+    margin-top: 120px;
+}
+
+#screen2 .card{
+    margin-top: 200px;
+}
+
+#screen3 .circle{
+    margin-top: -10px;
+}
+
+#screen4 .script{
+    margin-top: 200px;
+}
+
+#screen5 .script{
+  padding: 10px 10px;
+}
+
+#screen6 .circle{
+    margin-top: 150px;
+}
+
+
+.screen.active{display:block;}
+
+
+
+.circle{
+  width:140px;
+  height:140px;
+  border-radius:50%;
+  margin:30px auto;
+  background:rgba(255,0,128,0.15);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  box-shadow:0 0 40px rgba(255,0,150,.5);
+}
+
+.teddy{
+  width:170px;
+  border-radius: 50%;
+}
+
+#teddy2{
+    width: 150px;
+    border-radius: 50%;
+}
+
+.script{
+  font-family:'Pacifico',cursive;
+  font-size:32px;
+  margin: 10px 0;
+}
+
+.text{
+  opacity:.8;
+  margin-bottom:20px;
+}
+
+.btn{
+  background:linear-gradient(90deg,#ff2f92,#ff5bc8);
+  border:none;
+  padding:15px 40px;
+  color:#fff;
+  font-size:16px;
+  border-radius:40px;
+  cursor:pointer;
+  box-shadow:0 0 25px rgba(255,0,150,.6);
+}
+
+.hidden{opacity:0}
+
+.card{
+  background:rgba(255,0,120,0.1);
+  padding:30px;
+  border-radius:20px;
+  box-shadow:0 0 30px rgba(255,0,120,.5);
+}
+
+.bar{
+  height:16px;
+  background:#111;
+  border-radius:20px;
+  overflow:hidden;
+  margin:20px 0;
+}
+
+.fill{
+  height:100%;
+  width:0%;
+  background:linear-gradient(90deg,#ff7abf,#ff2f92);
+  transition:width .2s;
+}
+
+.warning{
+  color:#ff8bcf;
+}
+
+.list{
+  margin:30px 0;
+}
+
+.item{
+  background:rgba(255,255,255,.08);
+  margin:12px auto;
+  padding:16px;
+  width:90%;
+  border-radius:30px;
+}
+
+.note{
+  width:95%;
+  margin:40px auto;
+  padding:10px 10px;
+  background:linear-gradient(#ffd1e8,#ffb3d9);
+  color:#333;
+  border-radius:20px;
+}
+.note-text{
+  font-size: 11px;
+  text-transform: capitalize;
+  font-weight: 500;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.closed{
+  cursor:pointer;
+  animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+  0%{transform:scale(1)}
+  50%{transform:scale(1.05)}
+  100%{transform:scale(1)}
+}
+
+.note-heart{
+  font-size:40px;
+  color:#ff2f92;
+}
